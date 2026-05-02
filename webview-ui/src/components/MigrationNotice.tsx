@@ -1,4 +1,4 @@
-import { Button } from './ui/Button.js';
+﻿import { Button } from './ui/Button.js';
 
 interface MigrationNoticeProps {
   onDismiss: () => void;
@@ -14,19 +14,18 @@ export function MigrationNotice({ onDismiss }: MigrationNoticeProps) {
         className="pixel-panel py-24 px-32 max-w-xl text-center leading-[1.3]"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="text-5xl mb-12 text-accent">We owe you an apology!</div>
+        <div className="text-5xl mb-12 text-accent">很抱歉给你带来不便</div>
         <p className="text-xl m-0 mb-12">
-          We've just migrated to fully open-source assets, all built from scratch with love.
-          Unfortunately, this means your previous layout had to be reset.
+          我们刚刚迁移到完全开源的素材资源，所有内容都重新制作了一遍。
+          很遗憾，这意味着你之前的布局需要被重置。
         </p>
-        <p className="text-xl m-0 mb-12">We're really sorry about that.</p>
+        <p className="text-xl m-0 mb-12">对此我们非常抱歉。</p>
         <p className="text-xl m-0 mb-12">
-          The good news? This was a one-time thing, and it paves the way for some genuinely exciting
-          updates ahead.
+          好消息是，这只会发生一次，也为后续真正值得期待的新功能铺平了道路。
         </p>
-        <p className="text-xl m-0 mb-20">Stay tuned, and thanks for using Pixel Agents!</p>
+        <p className="text-xl m-0 mb-20">敬请期待，感谢使用 Pixel Agents！</p>
         <Button variant="accent" size="xl" onClick={onDismiss}>
-          Got it
+          知道了
         </Button>
       </div>
     </div>

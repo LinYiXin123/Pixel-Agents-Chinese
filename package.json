@@ -1,12 +1,12 @@
 {
   "name": "pixel-agents",
-  "displayName": "Pixel Agents",
-  "description": "Pixel art office where your Claude Code agents come to life as animated characters",
+  "displayName": "Pixel Agents 中文版",
+  "description": "将 Claude Code 代理以像素风角色形式展示的 VS Code 扩展，支持中文界面与可视化交互",
   "version": "1.3.0",
   "publisher": "pablodelucca",
   "repository": {
     "type": "git",
-    "url": "https://github.com/pablodelucca/pixel-agents"
+    "url": "https://github.com/LinYiXin123/Pixel-Agents-Chinese"
   },
   "icon": "icon.png",
   "license": "MIT",
@@ -22,18 +22,18 @@
     "commands": [
       {
         "command": "pixel-agents.showPanel",
-        "title": "Pixel Agents: Show Panel"
+        "title": "Pixel Agents：显示面板"
       },
       {
         "command": "pixel-agents.exportDefaultLayout",
-        "title": "Pixel Agents: Export Layout as Default"
+        "title": "Pixel Agents：导出默认布局"
       }
     ],
     "viewsContainers": {
       "panel": [
         {
           "id": "pixel-agents-panel",
-          "title": "Pixel Agents",
+          "title": "Pixel Agents 中文版",
           "icon": "$(window)"
         }
       ]
@@ -43,7 +43,7 @@
         {
           "type": "webview",
           "id": "pixel-agents.panelView",
-          "name": "Pixel Agents"
+          "name": "Pixel Agents 中文版"
         }
       ]
     }

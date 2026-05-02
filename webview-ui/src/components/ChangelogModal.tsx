@@ -1,4 +1,4 @@
-import { CHANGELOG_REPO_URL, changelogEntries, toMajorMinor } from '../changelogData.ts';
+﻿import { CHANGELOG_REPO_URL, changelogEntries, toMajorMinor } from '../changelogData.ts';
 import { Modal } from './ui/Modal.js';
 
 interface ChangelogModalProps {
@@ -17,11 +17,11 @@ export function ChangelogModal({ isOpen, onClose, currentVersion }: ChangelogMod
     <Modal
       isOpen={isOpen}
       onClose={onClose}
-      title={<span className="text-4xl">What's New in v{entry.version}</span>}
+      title={<span className="text-4xl">v{entry.version} 更新内容</span>}
       zIndex={51}
       className="min-w-sm!"
     >
-      {/* Body */}
+      {/* 内容 */}
       <div className="py-4 px-10 max-h-[60vh] overflow-y-auto">
         {entry.sections.map((section) => (
           <div key={section.title} className="mb-12">
@@ -36,10 +36,10 @@ export function ChangelogModal({ isOpen, onClose, currentVersion }: ChangelogMod
           </div>
         ))}
 
-        {/* Contributors */}
+        {/* 贡献者 */}
         {entry.contributors.length > 0 && (
           <div className="mb-8">
-            <div className="text-lg text-accent-bright mb-4">Contributors</div>
+            <div className="text-lg text-accent-bright mb-4">贡献者</div>
             <ul className="m-0 pl-18 list-disc">
               {entry.contributors.map((c) => (
                 <li key={c.name} className="text-sm mb-2">
@@ -51,7 +51,7 @@ export function ChangelogModal({ isOpen, onClose, currentVersion }: ChangelogMod
                   >
                     {c.name}
                   </a>
-                  {' — '}
+                  {' - '}
                   {c.description}
                 </li>
               ))}
@@ -60,7 +60,7 @@ export function ChangelogModal({ isOpen, onClose, currentVersion }: ChangelogMod
         )}
       </div>
 
-      {/* Footer */}
+      {/* 底部 */}
       <div className="py-6 px-10 border-t border-border mt-4 flex justify-center">
         <a
           href={`${CHANGELOG_REPO_URL}/blob/main/CHANGELOG.md`}
@@ -68,7 +68,7 @@ export function ChangelogModal({ isOpen, onClose, currentVersion }: ChangelogMod
           rel="noopener noreferrer"
           className="text-lg no-underline cursor-pointer transition-colors duration-200 hover:text-accent-bright"
         >
-          View on GitHub
+          在 GitHub 查看
         </a>
       </div>
     </Modal>
